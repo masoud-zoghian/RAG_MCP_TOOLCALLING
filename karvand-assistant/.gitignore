@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+!data/processed/*.sample.jsonl
+qdrant_storage/
+
